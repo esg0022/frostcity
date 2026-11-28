@@ -18,9 +18,9 @@ public class game extends AppCompatActivity {
     int madera = Recursos.madera;
     int carbon = Recursos.carbon;
     int hierro = Recursos.hierro;
-
     int poblacion = Recursos.poblacion;
     int casa = Recursos.casa;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -30,6 +30,9 @@ public class game extends AppCompatActivity {
         construir.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+
+
+
 
             }
         });
