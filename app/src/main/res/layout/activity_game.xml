@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".game"
-    android:background="@color/azul_celurico">
+    android:background="@color/azul_petrolio">
 
 
     <!--ventana de construccion-->
@@ -17,7 +17,7 @@
         android:layout_height="296dp"
         android:background="@drawable/borde_ventana"
         android:elevation="10dp"
-        android:visibility="visible"
+        android:visibility="gone"
 
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -28,47 +28,54 @@
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="205dp"
-            android:orientation="vertical">
+            android:layout_height="233dp"
+            android:layout_margin="10dp"
+            android:orientation="vertical"
+
+            >
 
             <Button
-                android:id="@+id/button10"
+                android:id="@+id/boton_x"
                 android:layout_width="60dp"
                 android:layout_height="60dp"
-                android:background="@drawable/boton_circular"
-                android:backgroundTint="@color/azul_petrolio"
-
                 android:text="x" />
 
             <Button
-                android:id="@+id/button8"
+                android:id="@+id/const_casa"
                 android:layout_width="match_parent"
                 android:layout_height="74dp"
+                android:background="@drawable/boton_normal"
+
                 android:text="casa" />
 
             <Button
-                android:id="@+id/button9"
+                android:id="@+id/const_product"
                 android:layout_width="match_parent"
                 android:layout_height="74dp"
+                android:background="@drawable/boton_normal"
+                android:layout_marginTop="3dp"
+
                 android:text="edificio de producción" />
 
         </LinearLayout>
 
     </FrameLayout>
 
+    <!--contenedor del juego-->
     <LinearLayout
         android:id="@+id/linearLayout3"
 
-        android:layout_width="406dp"
-        android:layout_height="251dp"
+        android:layout_width="411dp"
+        android:layout_height="252dp"
+        android:background="@drawable/borde_ventana"
         android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.49"
+        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
         <!--informacion de turno-->
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="55dp"
@@ -77,21 +84,22 @@
 
             <TextView
                 android:id="@+id/dia"
-                android:layout_width="125dp"
+                android:layout_width="105dp"
                 android:layout_height="22dp"
                 android:layout_weight="1"
-                android:textColor="@color/white"
-                android:text="dia" />
+                android:text="    dia:"
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/temp"
                 android:layout_width="125dp"
                 android:layout_height="22dp"
                 android:layout_weight="1"
-                android:textColor="@color/white"
-                android:text="temperatura" />
+                android:text="temperatura: "
+                android:textColor="@color/white" />
 
-        </LinearLayout>
+        </LinearLayout> <!--cierre de info del turno -->
+
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -104,40 +112,40 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textColor="@color/white"
-                android:text="población " />
+                android:text="población: "
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/casas"
-                android:textColor="@color/white"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="casas" />
+                android:text="casas: "
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/madera"
-                android:textColor="@color/white"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="madera" />
+                android:text="madera: "
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/hierro"
-                android:textColor="@color/white"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="hierro" />
+                android:text="hierro: "
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/carbon"
-                android:textColor="@color/white"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="carbon" />
+                android:text="carbon: "
+                android:textColor="@color/white" />
 
 
         </LinearLayout>
@@ -150,36 +158,36 @@
 
             <TextView
                 android:id="@+id/edificios"
-                android:textColor="@color/white"
                 android:layout_width="175dp"
                 android:layout_height="wrap_content"
-                android:text="edificios " />
+                android:text="edificios "
+                android:textColor="@color/white" />
 
             <TextView
-                android:id="@+id/textView9"
-                android:textColor="@color/white"
+                android:id="@+id/aserraderos"
                 android:layout_width="175dp"
                 android:layout_height="wrap_content"
-                android:text="aserraderos" />
+                android:text="aserraderos"
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/fundiciones"
-                android:textColor="@color/white"
                 android:layout_width="175dp"
                 android:layout_height="wrap_content"
-                android:text="fundiciones" />
+                android:text="fundiciones"
+                android:textColor="@color/white" />
 
             <TextView
                 android:id="@+id/minas"
-                android:textColor="@color/white"
                 android:layout_width="175dp"
                 android:layout_height="wrap_content"
-                android:text="minas" />
+                android:text="minas"
+                android:textColor="@color/white" />
         </LinearLayout>
 
         <LinearLayout
             android:id="@+id/linearLayout2"
-            android:layout_width="409dp"
+            android:layout_width="match_parent"
             android:layout_height="52dp"
             android:layout_marginTop="4dp"
             android:orientation="vertical">
@@ -187,27 +195,33 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
+                android:layout_gravity="center"
                 android:orientation="horizontal">
 
                 <Button
-                    android:id="@+id/button2"
+                    android:id="@+id/construir"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
+                    android:background="@drawable/boton_normal"
                     android:text="construir" />
 
                 <Button
-                    android:id="@+id/button3"
+                    android:id="@+id/pasar_dia"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
                     android:layout_weight="1"
+                    android:background="@drawable/boton_normal"
                     android:text="pasar dia" />
 
                 <Button
-                    android:id="@+id/button4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
+                    android:id="@+id/guardar"
+                    android:layout_width="119dp"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
+                    android:background="@drawable/boton_normal"
                     android:text="guardar" />
             </LinearLayout>
 
