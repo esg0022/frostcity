@@ -5,13 +5,15 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".menuDificultad">
+    tools:context=".menuDificultad"
+    android:background="@drawable/fondo_helado_normal">
 
     <LinearLayout
         android:id="@+id/linearLayout"
         android:layout_width="358dp"
         android:layout_height="234dp"
         android:orientation="horizontal"
+        android:background="@drawable/borde_ventana"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -40,6 +42,7 @@
 
     <TextView
         android:id="@+id/textView2"
+        android:textColor="@color/white"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="elige dificultad"

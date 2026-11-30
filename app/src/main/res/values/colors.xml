@@ -2,7 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="azul_oceano">#005A9C</color>
-    <color name="azul_celurico">#4682B4</color>
-    <color name="azul_petrolio">#084C61</color>
+
+    <color name="azul_oceano">#FF005A9C</color>
+    <color name="azul_oceano_transparente">#99005A9C</color>
+
+    <color name="azul_celurico">#FF4682B4</color>
+    <color name="azul_petrolio">#FF084C61</color>
 </resources>

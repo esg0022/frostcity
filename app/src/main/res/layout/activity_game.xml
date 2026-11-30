@@ -6,33 +6,34 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".game"
-    android:background="@color/azul_petrolio">
+    android:background="@drawable/fondo_helado_normal">
 
 
     <!--ventana de construccion-->
 
+    <!--contenedor del juego-->
+
     <FrameLayout
-        android:id="@+id/frameLayout"
-        android:layout_width="352dp"
-        android:layout_height="296dp"
-        android:background="@drawable/borde_ventana"
+        android:id="@+id/panel_cons"
+        android:layout_width="331dp"
+        android:layout_height="252dp"
+
+
         android:elevation="10dp"
-        android:visibility="gone"
+        android:visibility="visible"
 
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.271"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.813">
+        app:layout_constraintTop_toBottomOf="@+id/ventana"
+        app:layout_constraintVertical_bias="0.413">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="233dp"
             android:layout_margin="10dp"
-            android:orientation="vertical"
-
-            >
+            android:background="@drawable/borde_ventana"
+            android:orientation="vertical">
 
             <Button
                 android:id="@+id/boton_x"
@@ -45,25 +46,23 @@
                 android:layout_width="match_parent"
                 android:layout_height="74dp"
                 android:background="@drawable/boton_normal"
-
                 android:text="casa" />
 
             <Button
                 android:id="@+id/const_product"
                 android:layout_width="match_parent"
                 android:layout_height="74dp"
-                android:background="@drawable/boton_normal"
                 android:layout_marginTop="3dp"
-
+                android:background="@drawable/boton_normal"
                 android:text="edificio de producción" />
+
 
         </LinearLayout>
 
     </FrameLayout>
 
-    <!--contenedor del juego-->
     <LinearLayout
-        android:id="@+id/linearLayout3"
+        android:id="@+id/ventana"
 
         android:layout_width="411dp"
         android:layout_height="252dp"
@@ -71,9 +70,10 @@
         android:orientation="vertical"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.154">
 
         <!--informacion de turno-->
         <LinearLayout
