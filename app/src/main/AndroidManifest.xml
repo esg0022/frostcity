@@ -11,6 +11,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Frostcity">
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -21,13 +22,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity
             android:name=".menuDificultad"
             android:exported="false"
             android:theme="@style/Theme.Frostcity"
             android:windowSoftInputMode="adjustResize" />
+
         <activity
-            android:name=".game"
+            android:name=".Game"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

@@ -12,13 +12,13 @@ public class Recursos {
         public static int hierro;
 
         // Producción
-        public static int aserradero;
-        public static int mina;
-        public static int fundicion;
+        public static int aserradero = 0;
+        public static int mina = 0;
+        public static int fundicion = 0;
 
         // Medidores
         public static int descontento;
-        public static int dia;
+        public static int dia = 1;
 
         // Temperatura
         public static int nivelTemperatura = 0;

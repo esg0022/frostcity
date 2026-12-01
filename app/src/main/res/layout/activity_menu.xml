@@ -20,20 +20,20 @@
         app:layout_constraintTop_toTopOf="parent">
 
         <Button
-            android:id="@+id/construir"
+            android:id="@+id/facil"
             android:layout_width="132dp"
             android:layout_height="67dp"
             android:text="facil" />
 
         <Button
-            android:id="@+id/pass"
+            android:id="@+id/normal"
             android:layout_width="132dp"
             android:layout_height="67dp"
             android:layout_weight="1"
             android:text="normal" />
 
         <Button
-            android:id="@+id/save"
+            android:id="@+id/dificil"
             android:layout_width="132dp"
             android:layout_height="67dp"
             android:layout_weight="1"
@@ -41,7 +41,7 @@
     </LinearLayout>
 
     <TextView
-        android:id="@+id/textView2"
+        android:id="@+id/dificultadText"
         android:textColor="@color/white"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
