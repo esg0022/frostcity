@@ -45,6 +45,7 @@ public class Game extends AppCompatActivity {
     TextView txtAserraderos;
     TextView txtFundiciones;
     TextView txtMinas;
+    TextView txtDescontento;
     @Override
     protected void onCreate(Bundle savedInstanceState){
             super.onCreate(savedInstanceState);
@@ -65,8 +66,10 @@ public class Game extends AppCompatActivity {
             txtAserraderos = findViewById(R.id.aserraderos);
             txtFundiciones = findViewById(R.id.fundiciones);
             txtMinas = findViewById(R.id.minas);
+            txtDescontento = findViewById(R.id.descontento);
 
             actualizarUI();
+
 
             //acciones
             construir.setOnClickListener(new View.OnClickListener() {
@@ -74,17 +77,30 @@ public class Game extends AppCompatActivity {
                 public void onClick(View v) {
                     FrameLayout ventana = findViewById(R.id.panel_cons);
                     ventana.setVisibility(View.VISIBLE);
-
+                }
+            });
+            pasar.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    
 
                 }
             });
     }
+
 
     private void actualizarUI() {
         txtDia.setText("Día: " + dia);
         txtTemp.setText("Temperatura: " + nivelTemp);
         txtPoblacion.setText("Población: " + poblacion);
         txtCasas.setText("casas: " + casa);
+        txtMadera.setText("madera: " + madera);
+        txtHierro.setText("hierro: " + hierro);
+        txtCarbon.setText("carbon: " + carbon);
+        txtAserraderos.setText("Aserraderos: " + aserradero);
+        txtFundiciones.setText("fundiciones: " + fundicion);
+        txtMinas.setText("minas: " + mina);
+        txtDescontento.setText("descontento: " + descontento );
 
     }
 

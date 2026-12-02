@@ -78,7 +78,7 @@
         <!--informacion de turno-->
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="55dp"
+            android:layout_height="36dp"
             android:layout_weight="1"
             android:orientation="horizontal">
 
@@ -103,7 +103,7 @@
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="13dp"
             android:layout_weight="1"
             android:orientation="horizontal">
 
@@ -151,10 +151,18 @@
         </LinearLayout>
 
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="98dp"
+            android:layout_width="395dp"
+            android:layout_height="93dp"
             android:layout_weight="1"
             android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/descontento"
+                android:layout_width="175dp"
+                android:layout_height="11dp"
+                android:layout_weight="1"
+                android:textColor="@color/white"
+                android:text="descontento: " />
 
             <TextView
                 android:id="@+id/edificios"
