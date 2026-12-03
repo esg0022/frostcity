@@ -9,7 +9,9 @@ import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class Game extends AppCompatActivity {
+    //botones
     Button construir;
+    Button casa;
     Button pasar;
     Button guardar;
     Button x;
@@ -46,6 +48,8 @@ public class Game extends AppCompatActivity {
     TextView txtFundiciones;
     TextView txtMinas;
     TextView txtDescontento;
+
+
     @Override
     protected void onCreate(Bundle savedInstanceState){
             super.onCreate(savedInstanceState);
@@ -54,7 +58,10 @@ public class Game extends AppCompatActivity {
             //declaraciones y vinculaciones
             //botones
             construir = findViewById(R.id.construir);
+            pasar = findViewById(R.id.pasar_dia);
+            guardar = findViewById(R.id.guardar);
             x = findViewById(R.id.boton_x);
+
             //textos
             txtDia = findViewById(R.id.dia);
             txtTemp = findViewById(R.id.temp);
@@ -68,29 +75,56 @@ public class Game extends AppCompatActivity {
             txtMinas = findViewById(R.id.minas);
             txtDescontento = findViewById(R.id.descontento);
 
-            actualizarUI();
+
+            //ventanas
+            FrameLayout ventanaConst = findViewById(R.id.panel_cons);
 
 
             //acciones
+            actualizarUI();
             construir.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    FrameLayout ventana = findViewById(R.id.panel_cons);
-                    ventana.setVisibility(View.VISIBLE);
+                    pasar.setEnabled(false);
+                    guardar.setEnabled(false);
+
+                    ventanaConst.setVisibility(View.VISIBLE);
+                }
+
+            });
+            //construcción
+
+
+
+
+
+
+            x.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    ventanaConst.setVisibility(View.GONE);
+                    pasar.setEnabled(true);
+                    guardar.setEnabled(true);
                 }
             });
+
+
             pasar.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
+                    dia++;
+                    actualizarUI();
                     
 
                 }
             });
+
+
     }
 
 
     private void actualizarUI() {
-        txtDia.setText("Día: " + dia);
+        txtDia.setText("    Día: " + dia);
         txtTemp.setText("Temperatura: " + nivelTemp);
         txtPoblacion.setText("Población: " + poblacion);
         txtCasas.setText("casas: " + casa);
